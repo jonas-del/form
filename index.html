@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complete Registration Form</title>
+</head>
+<body>
+
+  <h2>Full User Registration Form with All Controls</h2>
+
+  <form action="/submit-registration" method="post" enctype="multipart/form-data">
+    
+    <!-- Full Name -->
+    <label for="fullname">Full Name:</label><br>
+    <input type="text" id="fullname" name="fullname" required><br><br>
+
+    <!-- Email -->
+    <label for="email">Email:</label><br>
+    <input type="email" id="email" name="email" required><br><br>
+
+    <!-- Search (e.g. search username) -->
+    <label for="search_username">Search Username:</label><br>
+    <input type="search" id="search_username" name="search_username"><br><br>
+
+    <!-- Password -->
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" required><br><br>
+
+    <!-- Phone -->
+    <label for="phone">Phone:</label><br>
+    <input type="tel" id="phone" name="phone"><br><br>
+
+    <!-- Date of Birth -->
+    <label for="dob">Date of Birth:</label><br>
+    <input type="date" id="dob" name="dob"><br><br>
+
+    <!-- Month of Registration -->
+    <label for="reg_month">Registration Month:</label><br>
+    <input type="month" id="reg_month" name="reg_month"><br><br>
+
+    <!-- Week of Availability -->
+    <label for="availability_week">Available Week:</label><br>
+    <input type="week" id="availability_week" name="availability_week"><br><br>
+
+    <!-- Experience (in years) -->
+    <label for="experience">Years of Experience:</label><br>
+    <input type="range" id="experience" name="experience" min="0" max="20" oninput="expOutput.value = experience.value">
+    <output name="expOutput" id="expOutput">10</output> years<br><br>
+
+    <!-- Favorite Color -->
+    <label for="color">Favorite Color:</label><br>
+    <input type="color" id="color" name="color"><br><br>
+
+    <!-- Skills (autocomplete with datalist) -->
+    <label for="skill_input">Top Skill:</label><br>
+    <input list="skills" id="skill_input" name="top_skill">
+    <datalist id="skills">
+      <option value="HTML">
+      <option value="CSS">
+      <option value="JavaScript">
+      <option value="Python">
+      <option value="Java">
+      <option value="C++">
+    </datalist><br><br>
+
+    <!-- Gender -->
+    <label>Gender:</label><br>
+    <input type="radio" id="gender_m" name="gender" value="Male"><label for="gender_m">Male</label><br>
+    <input type="radio" id="gender_f" name="gender" value="Female"><label for="gender_f">Female</label><br><br>
+
+    <!-- Toggle-like Checkbox -->
+    <label for="subscribe">Subscribe to Newsletter:</label>
+    <input type="checkbox" id="subscribe" name="subscribe" checked><br><br>
+
+    <!-- Upload Profile Image -->
+    <label for="profile_img">Upload Profile Image:</label><br>
+    <input type="file" id="profile_img" name="profile_img" accept="image/*"><br><br>
+
+    <!-- Bio -->
+    <label for="bio">Short Bio:</label><br>
+    <textarea id="bio" name="bio" rows="5" cols="50" placeholder="Tell us about yourself..."></textarea><br><br>
+
+    <!-- Personal Website -->
+    <label for="website">Website:</label><br>
+    <input type="url" id="website" name="website"><br><br>
+
+    <!-- Progress (e.g. simulate file completion) -->
+    <label>Profile Completion:</label><br>
+    <progress value="70" max="100"></progress> 70%<br><br>
+
+    <!-- Meter Example (e.g. skill level) -->
+    <label for="html_skill">HTML Skill Level:</label><br>
+    <meter id="html_skill" value="0.8" min="0" max="1">80%</meter><br><br>
+
+    <!-- Hidden Field -->
+    <input type="hidden" name="ref_code" value="reg-2025-xyz">
+
+    <!-- Button (custom JS actions) -->
+    <button type="button" onclick="alert('This is a test button!')">Click Me (JS Test)</button><br><br>
+
+    <!-- Submit & Reset Buttons -->
+    <input type="submit" value="Register">
+    <input type="reset" value="Reset">
+
+  </form>
+
+</body>
+</html>
